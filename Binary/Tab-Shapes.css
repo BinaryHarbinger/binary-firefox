@@ -1,0 +1,77 @@
+/*
+╔══════════════════════════╦═════════════════════════════════════════════════════════════════════════════[─]═[□]═[×]═╗
+║ Name                     ║ Binary Tabs                                                                             ║
+╠══════════════════════════╬═════════════════════════════════════════════════════════════════════════════════════════╣
+║ Description              ║ Cool compact tabs                                                                       ║
+╠══════════════════════════╬═════════════════════════════════════════════════════════════════════════════════════════╣
+║ Sub-Folder               ║ userChrome.css                                                                          ║
+╠══════════════════════════╬═════════════════════════════════════════════════════════════════════════════════════════╣
+║ Notable Help             ║ u/It_Was_The_Other_Guy                                                                  ║
+╚══════════════════════════╩═════════════════════════════════════════════════════════════════════════════════════════╝
+*/
+
+/* Root variables */
+
+:root {
+    --lwt-selected-tab-background-color: var(--toolbar-bgcolor) !important;
+    --chrome-content-separator-color: none !important;
+    --user-tab-rounding: 8px;
+    --tab-min-height: 30px !important; /* default tab height */
+    --tabs-top-gap: 8px;
+}
+
+/* Horizontal tabs by default */
+#tabbrowser-tabs {
+    margin-left: 5px ;
+    --user-tab-rounding: 8px;
+    padding-top: 6px;
+}
+
+.tabbrowser-tab {
+    min-height: var(--tab-min-height) !important;
+    max-height: var(--tab-min-height) !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+
+.tab-background {
+    border-radius: var(--user-tab-rounding) !important;
+    margin-block: 0 !important;
+}
+
+#TabsToolbar {
+    min-height: var(--tab-min-height) !important;
+    max-height: var(--tab-min-height) !important;
+    padding: 0 !important;
+}
+
+#TabsToolbar .toolbar-items,
+#TabsToolbar-customization-target {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+#toolbar-menubar {
+    margin-bottom: 0 !important;
+}
+
+:root #navigator-toolbox {
+    padding-top: 5px !important;
+}
+
+/* Vertical tabs */
+#tabbrowser-tabs[orient="vertical"] {
+    margin-left: 0px ;
+}
+
+#tabbrowser-tabs[orient="vertical"] .tabbrowser-tab {
+    min-height: 35px !important;       /* tab clickable height */
+    margin-block: 2px !important;      /* vertical spacing between tabs */
+    box-sizing: border-box !important;
+}
+
+#tabbrowser-tabs[orient="vertical"] .tab-background {
+    border-radius: var(--user-tab-rounding) !important;  /* same as horizontal tabs */
+    padding: 4px !important;                             /* inner “square” padding */
+    box-sizing: border-box !important;
+}

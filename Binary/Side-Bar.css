@@ -1,0 +1,46 @@
+
+/* ====== Root colors and variables ====== */
+:root {
+    --fg-main:      #b4befe;       /* main foreground / text color */
+    --bg-main:      #11111b;       /* main background color */
+    --border-main:  #b4befe;       /* main border color */
+    --floating-urlbar-radius: 10px;      /* rounded corners for URL bar or other boxes */
+    --floating-urlbar-width: 50%;        /* default width for floating elements */
+    --floating-urlbar-shadow: 0 4px 12px rgba(0,0,0,0.3); /* shadow effect for floating elements */
+}
+
+/* ====== Sidebar background ====== */
+
+/* Main sidebar container */
+#sidebar-box,
+#sidebar {
+    background: var(--bg-main) !important;
+}
+
+/* Internal scrollbox or content wrapper inside sidebar */
+#sidebar-box > scrollbox,
+#sidebar > scrollbox,
+.sidebar-main,
+.sidebar-main > scrollbox {
+    background: var(--bg-main) !important;
+}
+
+/* Sidebar button wrappers */
+.sidebar-main .buttons-wrapper,
+#sidebar-box .buttons-wrapper,
+#sidebar-box toolbarbutton,
+#sidebar-box .toolbarbutton-wrapper {
+    background-color: var(--bg-main) !important;
+    color: var(--fg-main) !important;
+    border-radius: 6px !important;
+    transition: background 0.2s ease-in-out !important;
+}
+
+/* Hover effect for sidebar buttons */
+.sidebar-main .buttons-wrapper:hover,
+#sidebar-box .buttons-wrapper:hover,
+#sidebar-box toolbarbutton:hover,
+#sidebar-box .toolbarbutton-wrapper:hover {
+    background-color: #1c1c2a !important;
+}
+

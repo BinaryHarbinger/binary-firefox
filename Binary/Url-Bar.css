@@ -1,0 +1,79 @@
+
+:root {
+    --fg-main:      #b4befe;
+    --bg-main:      #11111b;
+    --border-main:  #b4befe;
+    --floating-urlbar-radius: 10px;
+    --floating-urlbar-width: 50%;
+    --floating-urlbar-unfocused-padding: 2px;  /* controls visual height */
+    --floating-urlbar-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    --floating-urlbar-top-start: 6px;
+}
+
+/* Keep toolbar buttons visible */
+#nav-bar {
+    background: transparent !important;
+}
+
+/* Base floating URL bar (unfocused, compact) */
+#urlbar {
+    border: 2px solid var(--border-main) !important;
+    background-color: var(--bg-main) !important;
+    color: var(--fg-main) !important;
+    padding-top: var(--floating-urlbar-unfocused-padding) !important;
+    padding-bottom: var(--floating-urlbar-unfocused-padding) !important;
+    padding-left: 6px !important;
+    padding-right: 6px !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    width: var(--floating-urlbar-width) !important;
+    z-index: 9999 !important;
+    border-radius: var(--floating-urlbar-radius) !important;
+    box-shadow: var(--floating-urlbar-shadow) !important;
+    transition: all 0.2s ease-out !important;
+    box-sizing: border-box !important;
+}
+
+/* Focused state: float centered, restore normal height */
+#urlbar:focus,
+#urlbar:focus-within {
+    position: fixed !important;
+    top: 42% !important;
+    left: 50% !important;
+    transform: translate(-50%, -50%) !important;
+
+    padding-top: unset !important;
+    padding-bottom: unset !important;
+    z-index: 9999 !important;
+}
+
+/* Lock icon color */
+#identity-box {
+    fill: var(--fg-main) !important;
+}
+
+/* Clear URL button (the X) */
+#urlbar .urlbar-clear-button {
+    color: var(--fg-main) !important;
+}
+
+/* Search icon */
+#urlbar .urlbar-search-icon {
+    filter: invert(1) !important;  /* önceki kodda var(--fg-main) yazılmıştı, filter olarak invert daha güvenli */
+}
+
+/* Main URL bar background layers */
+#urlbar .textbox-input-box,
+#urlbar .urlbar-input,
+#urlbar .urlbar-background {
+    background-color: var(--bg-main) !important;  /* arka plan rengi */
+    border-radius: var(--floating-urlbar-radius) !important;  /* köşeler */
+    color: var(--fg-main) !important;  /* metin rengi */
+}
+
+/* Placeholder text */
+#urlbar .urlbar-input::placeholder {
+    color: #888888 !important;
+    font-style: italic;
+}
+
