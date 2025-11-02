@@ -5,7 +5,7 @@
     --border-main:  #b4befe;
     --floating-urlbar-radius: 10px;
     --floating-urlbar-width: 50%;
-    --floating-urlbar-unfocused-padding: 2px;  /* controls visual height */
+    --floating-urlbar-unfocused-padding: 0px;  /* controls visual height */
     --floating-urlbar-shadow: 0 4px 12px rgba(0,0,0,0.3);
     --floating-urlbar-top-start: 6px;
 }
@@ -13,6 +13,10 @@
 /* Keep toolbar buttons visible */
 #nav-bar {
     background: transparent !important;
+}
+
+#nav-bar .customization-target {
+    padding-bottom: 2px;
 }
 
 /* Base floating URL bar (unfocused, compact) */
